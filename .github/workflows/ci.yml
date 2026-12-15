@@ -1,0 +1,26 @@
+name: CI
+
+on:
+  push:
+  pull_request:
+
+jobs:
+  testar:
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v4
+      - name: Versões
+        run: |
+          rustc --version
+          cargo --version
+      - name: Testes (100% offline)
+        run: cargo test
+      - name: Demo, verificação do exemplo e gráfico byte a byte
+        run: |
+          cargo build --release
+          chmod +x bin/ara679
+          ./bin/ara679 demo
+          ./bin/ara679 verificar exemplo/trilha.jsonl
+          ./bin/ara679 consultar --quem robo-backup exemplo/trilha.jsonl
+          ./bin/ara679 grafico /tmp/grafico-679.svg
+          diff assets/grafico.svg /tmp/grafico-679.svg
