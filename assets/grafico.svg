@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="460" viewBox="0 0 720 460" font-family="Georgia, 'Times New Roman', serif">
+<rect width="720" height="460" fill="#4a3220"/>
+<rect x="16" y="16" width="688" height="428" fill="#f7efdb"/>
+<line x1="56" y1="16" x2="56" y2="444" stroke="#c46a5e" stroke-width="2"/>
+<line x1="24" y1="120" x2="696" y2="120" stroke="#b9c4d6" stroke-width="1"/>
+<line x1="24" y1="156" x2="696" y2="156" stroke="#b9c4d6" stroke-width="1"/>
+<line x1="24" y1="192" x2="696" y2="192" stroke="#b9c4d6" stroke-width="1"/>
+<line x1="24" y1="228" x2="696" y2="228" stroke="#b9c4d6" stroke-width="1"/>
+<line x1="24" y1="264" x2="696" y2="264" stroke="#b9c4d6" stroke-width="1"/>
+<line x1="24" y1="300" x2="696" y2="300" stroke="#b9c4d6" stroke-width="1"/>
+<line x1="24" y1="336" x2="696" y2="336" stroke="#b9c4d6" stroke-width="1"/>
+<line x1="24" y1="372" x2="696" y2="372" stroke="#b9c4d6" stroke-width="1"/>
+<line x1="24" y1="408" x2="696" y2="408" stroke="#b9c4d6" stroke-width="1"/>
+<text x="40" y="52" font-size="24" fill="#24304d">ARA 679 — Auditor de Automações</text>
+<text x="40" y="80" font-size="15" fill="#6a5a44">demo local: 8 registros por regra · período 2026-12-15T08:00 a 2026-12-15T12:00 · cadeia íntegra</text>
+<text x="40" y="123" font-size="15" fill="#24304d">backup-diario</text>
+<rect x="270" y="108" width="300" height="20" fill="#24304d"/>
+<text x="582" y="123" font-size="15" fill="#24304d">2</text>
+<text x="40" y="159" font-size="15" fill="#24304d">organizar-downloads</text>
+<rect x="270" y="144" width="300" height="20" fill="#24304d"/>
+<text x="582" y="159" font-size="15" fill="#24304d">2</text>
+<text x="40" y="195" font-size="15" fill="#24304d">organizar-fotos</text>
+<rect x="270" y="180" width="150" height="20" fill="#24304d"/>
+<text x="432" y="195" font-size="15" fill="#24304d">1</text>
+<text x="40" y="231" font-size="15" fill="#24304d">protecao-login</text>
+<rect x="270" y="216" width="150" height="20" fill="#24304d"/>
+<text x="432" y="231" font-size="15" fill="#24304d">1</text>
+<text x="40" y="267" font-size="15" fill="#24304d">publicar-sexta</text>
+<rect x="270" y="252" width="150" height="20" fill="#24304d"/>
+<text x="432" y="267" font-size="15" fill="#24304d">1</text>
+<text x="40" y="303" font-size="15" fill="#24304d">retencao-30-dias</text>
+<rect x="270" y="288" width="150" height="20" fill="#24304d"/>
+<text x="432" y="303" font-size="15" fill="#24304d">1</text>
+<circle cx="612" cy="368" r="46" fill="#9e2b25"/>
+<circle cx="612" cy="368" r="36" fill="none" stroke="#f3d9c8" stroke-width="2"/>
+<text x="612" y="364" font-size="15" fill="#f8e8d8" text-anchor="middle">ÍNTEGRO</text>
+<text x="612" y="384" font-size="11" fill="#f8e8d8" text-anchor="middle">8 selos</text>
+<text x="40" y="428" font-size="13" fill="#6a5a44">hash SHA-256 encadeado · quem fez o quê, quando e por qual regra</text>
+</svg>
