@@ -1,0 +1,18 @@
+[package]
+name = "ara679"
+version = "1.0.0"
+edition = "2021"
+description = "ARA 679 Auditor de Automações — trilha de auditoria local com hash encadeado, sem crates externas"
+license = "MIT"
+
+[lib]
+name = "ara679"
+path = "src/lib.rs"
+
+[[bin]]
+name = "ara679"
+path = "src/main.rs"
+
+[profile.release]
+opt-level = 3
+debug = false
